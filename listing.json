@@ -78,8 +78,6 @@
     "deepseek",
     "deepseek-harness",
     "dsh-plugin",
-    "mcp",
-    "mcp-server",
     "ai-agent",
     "translation"
   ],
