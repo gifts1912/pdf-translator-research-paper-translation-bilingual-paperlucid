@@ -2,6 +2,8 @@
 
 Turn an English paper into a Chinese PDF with the layout, formulas, figures and tables in place, read both side by side, and have the method explained paragraph by paragraph.
 
+To open it without a file, click “+” in the right sidebar and pick the **PaperLucid** card.
+
 ## How to use it
 
 1. Open a PDF in DeepSeek Harness and click **Translate paper** above it, or ask in the chat to translate the paper.

@@ -1,7 +1,7 @@
 {
   "name": "paperlucid",
   "displayName": "Research Paper & PDF Translator · PaperLucid",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Research paper and PDF translator: turn English papers into Chinese with layout, formulas, figures and tables kept in place, as a bilingual or Chinese-only PDF. Terms stay consistent. Layout parsed locally; your DeepSeek model translates.",
   "author": {
     "name": "Yunfan"
