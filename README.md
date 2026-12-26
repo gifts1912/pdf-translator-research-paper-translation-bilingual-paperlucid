@@ -34,7 +34,7 @@ In the chat:
 
 Or open a PDF and click **Translate paper** above it. The first run downloads the translation engine (about 270 MB, once).
 
-Needs a Mac with Apple silicon or 64-bit Windows 10 or 11. Scanned PDFs without selectable text are not supported yet. The first 2 papers are free in full; after that it is a one-time purchase with a full refund within 7 days.
+Needs a Mac with Apple silicon or 64-bit Windows 10 or 11. Scanned PDFs without selectable text are not supported yet. The first 2 papers are free in full; after that it is a one-time purchase.
 
 ## 英文论文翻译与PDF文献翻译 · PaperLucid
 
@@ -65,7 +65,7 @@ Needs a Mac with Apple silicon or 64-bit Windows 10 or 11. Scanned PDFs without 
 
 ## 收费
 
-前 2 篇完整免费，没有翻完的不算。之后一次买断，不限篇数。付款后 7 天内可以全额退款。
+前 2 篇完整免费，没有翻完的不算。之后一次买断，不限篇数。
 
 ## 隐私
 
