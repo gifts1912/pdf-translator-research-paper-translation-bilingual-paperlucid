@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.5 (2026-12-28)
+
+- Update PaperLucid Pro pricing to ¥49.9 / year ($10 / year outside Mainland China, one payment for one year with no automatic renewal; earlier lifetime purchases remain permanently valid).
+
 ## 0.1.4 (2026-12-28)
 
 - Keep the previous Chinese and bilingual editions readable during a retry. Detect incomplete PDF output and stalled engine downloads, and handle long paper titles.

@@ -34,7 +34,7 @@ In the chat:
 
 Or open a PDF and click **Translate paper** above it. The first run downloads the translation engine (about 270 MB, once).
 
-Needs a Mac with Apple silicon or 64-bit Windows 10 or 11. Scanned PDFs without selectable text are not supported yet. The first 2 papers are free in full; after that it is a one-time purchase.
+Needs a Mac with Apple silicon or 64-bit Windows 10 or 11. Scanned PDFs without selectable text are not supported yet. The first 2 papers are free in full; after that, one payment covers one year with no automatic renewal.
 
 ## 英文论文翻译与PDF文献翻译 · PaperLucid
 
@@ -65,7 +65,7 @@ Needs a Mac with Apple silicon or 64-bit Windows 10 or 11. Scanned PDFs without 
 
 ## 收费
 
-前 2 篇完整免费，没有翻完的不算。之后一次买断，不限篇数。
+前 2 篇完整免费，没有翻完的不算。之后一次付款用一年，到期不自动续费，不限篇数。
 
 ## 隐私
 
@@ -80,7 +80,7 @@ Needs a Mac with Apple silicon or 64-bit Windows 10 or 11. Scanned PDFs without 
 
 Free and paid DeepSeek Harness / VS Code / Cursor / Claude Code plugins from the same team. If this one helps, a ⭐ on its repository helps others find it. 同一团队的其他插件，觉得有用欢迎到仓库点个 ⭐。
 
-- **[AI Notes & To-Do for Focus · NoteHandoff](https://github.com/gifts1912/ai-notes-memo-todo-agent-task-manager-notehandoff)** — 不打断思路的AI笔记与待办 · NoteHandoff
+- **[AI Notes & To-Do for Focus · NoteHandoff](https://github.com/gifts1912/ai-notes-memo-todo-agent-task-manager-notehandoff)** — AI笔记·待办·任务交接 · NoteHandoff
 - **[Markdown Mindmap · Inkmap](https://github.com/gifts1912/markdown-mindmap-inkmap)** — Markdown 思维导图 · Inkmap
 - **[AI Humanizer & Chinese Rewrite · PlainTone](https://github.com/gifts1912/ai-humanizer-chinese-rewrite-plaintone)** — 去AI味改写与文章润色 · PlainTone
 - **[AI Slop UI Linter & WCAG Contrast · DomCraft](https://github.com/gifts1912/frontend-ui-design-linter-domcraft)** — 前端去AI味与UI规范检查 · DomCraft
@@ -88,7 +88,7 @@ Free and paid DeepSeek Harness / VS Code / Cursor / Claude Code plugins from the
 - **[AI Chat History & Session Handoff · WarmPass](https://github.com/gifts1912/ai-chat-history-resume-session-handoff-claude-code-codex-cursor-warmpass)** — AI 对话历史续聊与会话迁移 · WarmPass
 
 <details>
-<summary>All 33 plugins · 全部 33 个插件</summary>
+<summary>All 34 plugins · 全部 34 个插件</summary>
 
 - **[i18n Missing Keys & Locale Sync · GlotGrid](https://github.com/gifts1912/GlotGrid)** — 国际化漏翻检查与硬编码扫描 · GlotGrid
 - **[Visual Regression & E2E Testing · ProofStage](https://github.com/gifts1912/ProofStage)** — 视觉回归测试与截图对比 · ProofStage
@@ -111,6 +111,7 @@ Free and paid DeepSeek Harness / VS Code / Cursor / Claude Code plugins from the
 - **[Grade Analysis & Student Comments · GradeNote](https://github.com/gifts1912/grade-analysis-student-comments-gradenote)** — 成绩分析与学生评语生成 · GradeNote
 - **[Shenlun Essay Grading & Feedback · ScoreLens](https://github.com/gifts1912/shenlun-essay-grading-scorelens)** — 申论批改与采分点分析 · ScoreLens
 - **[WeChat Markdown & Article Format · WeLayout](https://github.com/gifts1912/wechat-markdown-article-format-welayout)** — 公众号排版与Markdown转公众号 · WeLayout
+- **[Content Repurpose & Cross-Post · CrossPost](https://github.com/gifts1912/multi-platform-content-repurpose-crosspost)** — 一稿多发与公众号转小红书 · CrossPost
 - **[Excel Data Cleaning & Pivot · SheetForge](https://github.com/gifts1912/SheetForge)** — Excel表格数据清洗与数据透视表 · SheetForge
 - **[API Contract Drift & OpenAPI Mock · PactPulse](https://github.com/gifts1912/PactPulse)** — 接口调试与前后端联调 · PactPulse
 - **[AI Refactor & Regression Guard · KeepFix](https://github.com/gifts1912/code-refactoring-regression-guardrail-git-bug-fix-keepfix)** — AI代码重构防回归与Bug修复保护 · KeepFix

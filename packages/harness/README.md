@@ -23,7 +23,7 @@ You can import your own glossary (CSV, one `English,Chinese` pair per line).
 
 ## Price
 
-The first 2 papers are free and complete; unfinished ones do not count. After that it is a one-time purchase for any number of papers.
+The first 2 papers are free and complete; unfinished ones do not count. After that, one payment covers one year with no automatic renewal, for any number of papers.
 
 ## Privacy
 
