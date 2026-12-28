@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.7 (2026-12-28)
+
+- Fix floating recommendation cards covering the reader toolbar and error banners, prevent narrow split-pane header/toolbar clipping, auto-close the upgrade dialog after signing in to an active Pro account, distinguish expired 1-year passes with renewal prompts, skip common bilingual CSV glossary headers, and polish English singular page counts and prepare-page navigation.
+
 ## 0.1.6 (2026-12-28)
 
 - Fixed WeChat Pay QR codes getting cut off in short sidebars. A checkout view is counted only after the code loads and is visible.
