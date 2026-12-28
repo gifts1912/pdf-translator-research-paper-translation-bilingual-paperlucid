@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.6 (2026-12-28)
+
+- Fixed WeChat Pay QR codes getting cut off in short sidebars. A checkout view is counted only after the code loads and is visible.
+
 ## 0.1.5 (2026-12-28)
 
 - Update PaperLucid Pro pricing to ¥49.9 / year ($10 / year outside Mainland China, one payment for one year with no automatic renewal; earlier lifetime purchases remain permanently valid).
