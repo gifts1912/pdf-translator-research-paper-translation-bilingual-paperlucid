@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.8 (2026-12-29)
+
+- Retry a busy model or an empty response once. Report partially translated documents separately from complete failures.
+
 ## 0.1.7 (2026-12-28)
 
 - Fix floating recommendation cards covering the reader toolbar and error banners, prevent narrow split-pane header/toolbar clipping, auto-close the upgrade dialog after signing in to an active Pro account, distinguish expired 1-year passes with renewal prompts, skip common bilingual CSV glossary headers, and polish English singular page counts and prepare-page navigation.
