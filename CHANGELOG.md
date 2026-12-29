@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.9 (2026-12-29)
+
+- Upgrade bilingual ASO display name, search keywords, real-UI documentation, and DeepSeek Harness integration metadata.
+
 ## 0.1.8 (2026-12-29)
 
 - Retry a busy model or an empty response once. Report partially translated documents separately from complete failures.

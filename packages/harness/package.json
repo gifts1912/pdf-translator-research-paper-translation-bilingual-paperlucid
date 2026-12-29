@@ -1,7 +1,7 @@
 {
   "name": "dsh-pdf-translator-research-paper-translation-bilingual-paperlucid",
-  "version": "0.1.8",
-  "description": "Research paper and PDF translator: turn English papers into Chinese with layout, formulas, figures and tables kept in place, as a bilingual or Chinese-only PDF. Terms stay consistent. Layout parsed locally; your DeepSeek model translates.",
+  "version": "0.1.9",
+  "description": "Research paper and PDF translator: translate English papers and SCI literature PDFs into bilingual or Chinese PDFs with layout, formulas, figures, tables and terms kept consistent. Layout parsed locally.",
   "homepage": "https://zhiyuanv.com/paperlucid.html",
   "repository": {
     "type": "git",
