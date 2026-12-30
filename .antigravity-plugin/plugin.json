@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "paperlucid",
   "displayName": "Research Paper & PDF Translator · PaperLucid",
-  "version": "0.1.11",
+  "version": "0.1.12",
   "description": "Research paper and PDF translator: translate English papers and SCI literature PDFs into bilingual or Chinese PDFs with layout, formulas, figures, tables and terms kept consistent. Layout parsed locally.",
   "suggestedPrompts": [
     "Use PaperLucid in the current workspace",
