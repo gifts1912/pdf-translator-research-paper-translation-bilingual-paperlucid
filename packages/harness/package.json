@@ -1,6 +1,6 @@
 {
   "name": "dsh-pdf-translator-research-paper-translation-bilingual-paperlucid",
-  "version": "0.1.12",
+  "version": "0.1.13",
   "description": "Research paper and PDF translator: translate English papers and SCI literature PDFs into bilingual or Chinese PDFs with layout, formulas, figures, tables and terms kept consistent. Layout parsed locally.",
   "homepage": "https://zhiyuanv.com/paperlucid.html",
   "repository": {
