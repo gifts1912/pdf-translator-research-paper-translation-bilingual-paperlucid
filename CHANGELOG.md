@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.1.14 — 2026-12-31
+
+沿用翻译结果复核，改进扫描页、缺页、缺字等异常的定位。支持分块传输符合条件的异常 PDF，方便复现处理问题。
+
+只有你同意自动上传异常样本后，插件才会在处理异常时上传符合条件的样本。样本包括当前任务的完整 PDF 原件。样本内容未经脱敏，采用加密传输和保存，仅用于排查问题和改进产品，最长保留 30 天。请仅在有权分享时开启，可随时在隐私设置中关闭。
+
+The existing translation review now helps diagnose scanned pages, missing pages and missing glyphs. With permission, eligible failures can send the complete original PDF in encrypted blocks for troubleshooting. Sample contents are not redacted. Encrypted samples are kept for up to 30 days. You can turn sharing off in privacy settings.
+
 ## 0.1.13 — 2026-12-30
 
 改进推荐反馈统计，区分卡片展示位置与实际可见时长，并遵循推荐偏好设置。
