@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.15 — 2026-12-31
+
+从 DeepSeek Harness 左侧栏直接打开 PaperLucid，在主区域使用，点“返回对话”即可回到会话。原来的右侧栏入口继续保留。
+
+Open PaperLucid from the DeepSeek Harness left sidebar and return to chat from the main panel. The right sidebar remains available.
+
 ## 0.1.14 — 2026-12-31
 
 沿用翻译结果复核，改进扫描页、缺页、缺字等异常的定位。支持分块传输符合条件的异常 PDF，方便复现处理问题。
